@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    height: 85vh;
+    width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.card1 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/pexels-photo-911758.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+     padding: 10px 10px;
+     height: 40vh;
+}
+.card2 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/house-isolated-field1.jpg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     border-radius: 20px;
+      padding: 10px 10px;
+      height: 40vh;
+}
+.card3 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/pexels-photo-3855622.jpeg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     border-radius: 20px;
+      padding: 10px 10px;
+      height: 40vh;
+}
+.card4 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/pexels-photo-3924335.jpeg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     border-radius: 20px;
+      padding: 10px 10px;
+      height: 40vh;
+}
+.card5 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/pexels-photo-1769369.jpeg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     border-radius: 20px;
+      padding: 10px 10px;
+      height: 40vh;
+}
+.card6 {
+    background-image: url("https://assets.nicepagecdn.com/11a8ddce/4460241/images/pexels-photo-3874015.jpeg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     border-radius: 20px;
+      padding: 10px 10px;
+      height: 40vh;
+}
+.box {
+    height: 10vh;
+    width: 100%;
+    background: #FFFFFF;
+    padding: 15px 15px;
+    margin-top: 28vh;
+    border-radius: 20px;
+    
+}
+.box h2 {
+   font-size: 22px;
+   font-weight: 900;
+}
+.box h4 {
+    font-size: 16px;
+   font-family: sans-serif;
+   font-weight: 500;
+   padding-top: 10px;
+   color: #686868;
+}
+
+@media (max-width: 800px) {
+    .container {
+        width: 700;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 400px;
+        grid-template-columns: 1fr;
+    }
+    .box {
+        width: 400px;
+    }
+}
